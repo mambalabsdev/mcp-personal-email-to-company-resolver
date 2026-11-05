@@ -1,7 +1,7 @@
 {
   "name": "mcp-personal-email-to-company-resolver",
   "displayName": "Personal Email to Company Resolver",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Personal Email to Company Resolver. Find the likely employer behind a Gmail, Outlook, or other free mail signup, with a confidence and the public evidence, from Gravatar, signed GitHub commits, and LinkedIn results. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
