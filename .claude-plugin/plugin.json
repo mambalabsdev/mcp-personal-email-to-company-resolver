@@ -1,0 +1,46 @@
+{
+  "name": "mamba-personal-email-to-company-resolver",
+  "displayName": "Personal Email to Company Resolver",
+  "version": "1.0.2",
+  "description": "MCP server for Personal Email to Company Resolver. Find the likely employer behind a Gmail, Outlook, or other free mail signup, with a confidence and the public evidence, from Gravatar, signed GitHub commits, and LinkedIn results. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/personal-email-to-company-resolver",
+  "repository": "https://github.com/mambalabsdev/mcp-personal-email-to-company-resolver",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "email-enrichment",
+    "plg",
+    "signup-enrichment",
+    "reverse-email"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/personal-email-to-company-resolver",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-personal-email-to-company-resolver/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-personal-email-to-company-resolver": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-personal-email-to-company-resolver@1.0.2"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
