@@ -81,6 +81,7 @@ Every buyer facing input of the actor, unchanged. Omitted inputs take the actor'
 | `github_token` | string | Optional, your own free GitHub token |
 | `search_web` | string | true adds one exact Google search per address left without an employer. Default false |
 | `use_linkedin_resolver` | string | true (default) runs Person LinkedIn URL Resolver from your account, billed at its own price |
+| `suggest_work_email` | string | true adds work email patterns at the employer domain and an MX check. Patterns only, nothing sent or verified. Default false |
 | `country` | string | Google country code. Default us |
 | `max_charge_usd` | string | Optional cost cap for the run |
 

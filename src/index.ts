@@ -219,6 +219,7 @@ server.registerTool(
       github_token: z.string().optional().describe("Optional. Your own free GitHub token, for batches over about 25 addresses. Used for this run only and never stored."),
       search_web: bool().describe("true adds one exact Google search for an address that Gravatar and GitHub leave without an employer. Default false."),
       use_linkedin_resolver: bool().describe("true (default) runs Mamba Labs Person LinkedIn URL Resolver from your account for the addresses with a name and an employer, billed at that actor's own price per person sent to it, found or not (0.035 USD on the free plan). false skips it."),
+      suggest_work_email: bool().describe("true adds work_email_candidates (the 4 most common company address patterns at the employer domain), employer_domain_accepts_mail (MX record), pattern_domain, and pattern_domain_source to rows with a name and an employer. Patterns only, nothing is sent or verified. No extra charge. Default false."),
       country: z.string().optional().describe("Two letter Google country code. Default us."),
       max_charge_usd: z.string().optional().describe("Optional. The run stops before a charge that would pass this amount; it is passed to the LinkedIn step too."),
     },
