@@ -6,6 +6,8 @@
 
 Give it a free mail address (Gmail, Outlook, iCloud, Yahoo, and about 140 more consumer domains). Each run reads the public Gravatar profile for the address, the GitHub account whose public commits are signed with it, and, for a name with an employer, Mamba Labs Person LinkedIn URL Resolver. It returns one row per address with the person's name, likely employer, employer domain, and a confidence. It never contacts the mailbox and never opens LinkedIn.
 
+![Personal Email to Company Resolver output sample](docs/screenshots/personal-email-to-company-resolver.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
